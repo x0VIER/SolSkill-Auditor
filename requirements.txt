@@ -1,0 +1,5 @@
+slither-analyzer
+solc-select
+crytic-compile
+py-solc-x
+colorama
